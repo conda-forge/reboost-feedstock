@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: reboost
-  version: "1.4.2"
+  version: "1.5.0"
   python_min: "3.11"
   python_check_max: "3.14"
 
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 7a7ada544842e8a1ad7188d2b57bfa5f57f8b8d3eb71e72be3dc4a5ed4483b2d
+  sha256: 183b6f3f7e72f5c66d3fb69e86ee3e00639a05397401ca140c779ad2f162ef03
 
 build:
   number: 0
